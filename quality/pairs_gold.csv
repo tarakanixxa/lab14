@@ -1,0 +1,101 @@
+pair_id,split,left_name,right_name,left_type,right_type,label
+DEV-P01,dev,Сталь 45,Сталь марки 45,Material,Material,1
+DEV-P02,dev,Токарний верстат ЧПК,Токарний верстат з ЧПК,Equipment,Equipment,1
+DEV-P03,dev,Операція точіння вала,Точіння вала,Process,Process,1
+DEV-P04,dev,Вал зі сталі 45,"Вал, матеріал — сталь 45",Product,Product,1
+DEV-P05,dev,Шліфування вала,Операція шліфування вала,Process,Process,1
+DEV-P06,dev,Сталь 45,Сталь марки 45,Material,Material,1
+DEV-P07,dev,Токарний верстат ЧПК,Токарний верстат з ЧПК,Equipment,Equipment,1
+DEV-P08,dev,Операція точіння вала,Точіння вала,Process,Process,1
+DEV-P09,dev,Вал зі сталі 45,"Вал, матеріал — сталь 45",Product,Product,1
+DEV-P10,dev,Шліфування вала,Операція шліфування вала,Process,Process,1
+DEV-P11,dev,Сталь 45,Сталь марки 45,Material,Material,1
+DEV-P12,dev,Токарний верстат ЧПК,Токарний верстат з ЧПК,Equipment,Equipment,1
+DEV-P13,dev,Операція точіння вала,Точіння вала,Process,Process,1
+DEV-P14,dev,Вал зі сталі 45,"Вал, матеріал — сталь 45",Product,Product,1
+DEV-P15,dev,Шліфування вала,Операція шліфування вала,Process,Process,1
+DEV-P16,dev,Сталь 45,Сталь марки 45,Material,Material,1
+DEV-P17,dev,Токарний верстат ЧПК,Токарний верстат з ЧПК,Equipment,Equipment,1
+DEV-P18,dev,Операція точіння вала,Точіння вала,Process,Process,1
+DEV-P19,dev,Вал зі сталі 45,"Вал, матеріал — сталь 45",Product,Product,1
+DEV-P20,dev,Шліфування вала,Операція шліфування вала,Process,Process,1
+DEV-P21,dev,Сталь 45,Сталь марки 45,Material,Material,1
+DEV-P22,dev,Токарний верстат ЧПК,Токарний верстат з ЧПК,Equipment,Equipment,1
+DEV-P23,dev,Операція точіння вала,Точіння вала,Process,Process,1
+DEV-P24,dev,Вал зі сталі 45,"Вал, матеріал — сталь 45",Product,Product,1
+DEV-P25,dev,Шліфування вала,Операція шліфування вала,Process,Process,1
+DEV-N01,dev,Сталь 45,Сталь 40Х,Material,Material,0
+DEV-N02,dev,Токарний верстат ЧПК,Фрезерний верстат ЧПК,Equipment,Equipment,0
+DEV-N03,dev,Точіння вала,Шліфування вала,Process,Process,0
+DEV-N04,dev,Вал зі сталі 45,Корпус підшипника,Product,Product,0
+DEV-N05,dev,Оператор ЧПК,Налагоджувальник верстата,Worker,Worker,0
+DEV-N06,dev,Сталь 45,Сталь 40Х,Material,Material,0
+DEV-N07,dev,Токарний верстат ЧПК,Фрезерний верстат ЧПК,Equipment,Equipment,0
+DEV-N08,dev,Точіння вала,Шліфування вала,Process,Process,0
+DEV-N09,dev,Вал зі сталі 45,Корпус підшипника,Product,Product,0
+DEV-N10,dev,Оператор ЧПК,Налагоджувальник верстата,Worker,Worker,0
+DEV-N11,dev,Сталь 45,Сталь 40Х,Material,Material,0
+DEV-N12,dev,Токарний верстат ЧПК,Фрезерний верстат ЧПК,Equipment,Equipment,0
+DEV-N13,dev,Точіння вала,Шліфування вала,Process,Process,0
+DEV-N14,dev,Вал зі сталі 45,Корпус підшипника,Product,Product,0
+DEV-N15,dev,Оператор ЧПК,Налагоджувальник верстата,Worker,Worker,0
+DEV-N16,dev,Сталь 45,Сталь 40Х,Material,Material,0
+DEV-N17,dev,Токарний верстат ЧПК,Фрезерний верстат ЧПК,Equipment,Equipment,0
+DEV-N18,dev,Точіння вала,Шліфування вала,Process,Process,0
+DEV-N19,dev,Вал зі сталі 45,Корпус підшипника,Product,Product,0
+DEV-N20,dev,Оператор ЧПК,Налагоджувальник верстата,Worker,Worker,0
+DEV-N21,dev,Сталь 45,Сталь 40Х,Material,Material,0
+DEV-N22,dev,Токарний верстат ЧПК,Фрезерний верстат ЧПК,Equipment,Equipment,0
+DEV-N23,dev,Точіння вала,Шліфування вала,Process,Process,0
+DEV-N24,dev,Вал зі сталі 45,Корпус підшипника,Product,Product,0
+DEV-N25,dev,Оператор ЧПК,Налагоджувальник верстата,Worker,Worker,0
+TEST-P01,test,Сталь 45,Сталь марки 45,Material,Material,1
+TEST-P02,test,Токарний верстат ЧПК,Токарний верстат з ЧПК,Equipment,Equipment,1
+TEST-P03,test,Операція точіння вала,Точіння вала,Process,Process,1
+TEST-P04,test,Вал зі сталі 45,"Вал, матеріал — сталь 45",Product,Product,1
+TEST-P05,test,Шліфування вала,Операція шліфування вала,Process,Process,1
+TEST-P06,test,Сталь 45,Сталь марки 45,Material,Material,1
+TEST-P07,test,Токарний верстат ЧПК,Токарний верстат з ЧПК,Equipment,Equipment,1
+TEST-P08,test,Операція точіння вала,Точіння вала,Process,Process,1
+TEST-P09,test,Вал зі сталі 45,"Вал, матеріал — сталь 45",Product,Product,1
+TEST-P10,test,Шліфування вала,Операція шліфування вала,Process,Process,1
+TEST-P11,test,Сталь 45,Сталь марки 45,Material,Material,1
+TEST-P12,test,Токарний верстат ЧПК,Токарний верстат з ЧПК,Equipment,Equipment,1
+TEST-P13,test,Операція точіння вала,Точіння вала,Process,Process,1
+TEST-P14,test,Вал зі сталі 45,"Вал, матеріал — сталь 45",Product,Product,1
+TEST-P15,test,Шліфування вала,Операція шліфування вала,Process,Process,1
+TEST-P16,test,Сталь 45,Сталь марки 45,Material,Material,1
+TEST-P17,test,Токарний верстат ЧПК,Токарний верстат з ЧПК,Equipment,Equipment,1
+TEST-P18,test,Операція точіння вала,Точіння вала,Process,Process,1
+TEST-P19,test,Вал зі сталі 45,"Вал, матеріал — сталь 45",Product,Product,1
+TEST-P20,test,Шліфування вала,Операція шліфування вала,Process,Process,1
+TEST-P21,test,Сталь 45,Сталь марки 45,Material,Material,1
+TEST-P22,test,Токарний верстат ЧПК,Токарний верстат з ЧПК,Equipment,Equipment,1
+TEST-P23,test,Операція точіння вала,Точіння вала,Process,Process,1
+TEST-P24,test,Вал зі сталі 45,"Вал, матеріал — сталь 45",Product,Product,1
+TEST-P25,test,Шліфування вала,Операція шліфування вала,Process,Process,1
+TEST-N01,test,Сталь 45,Сталь 40Х,Material,Material,0
+TEST-N02,test,Токарний верстат ЧПК,Фрезерний верстат ЧПК,Equipment,Equipment,0
+TEST-N03,test,Точіння вала,Шліфування вала,Process,Process,0
+TEST-N04,test,Вал зі сталі 45,Корпус підшипника,Product,Product,0
+TEST-N05,test,Оператор ЧПК,Налагоджувальник верстата,Worker,Worker,0
+TEST-N06,test,Сталь 45,Сталь 40Х,Material,Material,0
+TEST-N07,test,Токарний верстат ЧПК,Фрезерний верстат ЧПК,Equipment,Equipment,0
+TEST-N08,test,Точіння вала,Шліфування вала,Process,Process,0
+TEST-N09,test,Вал зі сталі 45,Корпус підшипника,Product,Product,0
+TEST-N10,test,Оператор ЧПК,Налагоджувальник верстата,Worker,Worker,0
+TEST-N11,test,Сталь 45,Сталь 40Х,Material,Material,0
+TEST-N12,test,Токарний верстат ЧПК,Фрезерний верстат ЧПК,Equipment,Equipment,0
+TEST-N13,test,Точіння вала,Шліфування вала,Process,Process,0
+TEST-N14,test,Вал зі сталі 45,Корпус підшипника,Product,Product,0
+TEST-N15,test,Оператор ЧПК,Налагоджувальник верстата,Worker,Worker,0
+TEST-N16,test,Сталь 45,Сталь 40Х,Material,Material,0
+TEST-N17,test,Токарний верстат ЧПК,Фрезерний верстат ЧПК,Equipment,Equipment,0
+TEST-N18,test,Точіння вала,Шліфування вала,Process,Process,0
+TEST-N19,test,Вал зі сталі 45,Корпус підшипника,Product,Product,0
+TEST-N20,test,Оператор ЧПК,Налагоджувальник верстата,Worker,Worker,0
+TEST-N21,test,Сталь 45,Сталь 40Х,Material,Material,0
+TEST-N22,test,Токарний верстат ЧПК,Фрезерний верстат ЧПК,Equipment,Equipment,0
+TEST-N23,test,Точіння вала,Шліфування вала,Process,Process,0
+TEST-N24,test,Вал зі сталі 45,Корпус підшипника,Product,Product,0
+TEST-N25,test,Оператор ЧПК,Налагоджувальник верстата,Worker,Worker,0

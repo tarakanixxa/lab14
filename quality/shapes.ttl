@@ -1,0 +1,25 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ex: <https://metal-detail.example/schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:EquipmentShape a sh:NodeShape ;
+  sh:targetClass ex:Equipment ;
+  sh:property [ sh:path ex:assetId ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path ex:name ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path ex:source ; sh:minCount 1 ; sh:datatype xsd:string ] .
+
+ex:MaterialShape a sh:NodeShape ;
+  sh:targetClass ex:Material ;
+  sh:property [ sh:path ex:materialCode ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path ex:name ; sh:minCount 1 ; sh:datatype xsd:string ] .
+
+ex:ProcessShape a sh:NodeShape ;
+  sh:targetClass ex:Process ;
+  sh:property [ sh:path ex:processId ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path ex:name ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path ex:source ; sh:minCount 1 ; sh:datatype xsd:string ] .
+
+ex:WorkerShape a sh:NodeShape ;
+  sh:targetClass ex:Worker ;
+  sh:property [ sh:path ex:employeeId ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path ex:name ; sh:minCount 1 ; sh:datatype xsd:string ] .

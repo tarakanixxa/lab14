@@ -1,0 +1,20 @@
+name: knowledge-quality-gate
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Validate knowledge quality
+        run: pytest -q
+      - name: Deduplication evaluation
+        run: python quality/dedup.py --pairs quality/pairs_gold.csv --split test
+      - name: Baseline profile
+        run: python quality/profile.py --input quality/data/entities.json --out quality/metrics_ci.json

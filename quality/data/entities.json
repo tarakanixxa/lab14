@@ -1,0 +1,58 @@
+[
+  {
+    "id": "MAT-001",
+    "name": "Сталь 45",
+    "type": "Material",
+    "description": "Конструкційна вуглецева якісна сталь",
+    "source": "spec-material-01",
+    "updated_at": "2026-11-20"
+  },
+  {
+    "id": "MAT-002",
+    "name": "Сталь марки 45",
+    "type": "Material",
+    "description": "Конструкційна вуглецева якісна сталь",
+    "source": "spec-material-02",
+    "updated_at": "2026-11-21"
+  },
+  {
+    "id": "EQ-001",
+    "name": "Токарний верстат ЧПК",
+    "type": "Equipment",
+    "description": "Обробка тіл обертання",
+    "source": "passport-cnc-01",
+    "updated_at": "2026-11-20"
+  },
+  {
+    "id": "EQ-002",
+    "name": "Токарний верстат з ЧПК",
+    "type": "Equipment",
+    "description": "Обробка тіл обертання",
+    "source": "passport-cnc-02",
+    "updated_at": "2026-11-20"
+  },
+  {
+    "id": "PR-001",
+    "name": "Точіння вала",
+    "type": "Process",
+    "description": "Механічна обробка заготовки на токарному верстаті",
+    "source": "route-001",
+    "updated_at": "2026-11-22"
+  },
+  {
+    "id": "PR-002",
+    "name": "Шліфування вала",
+    "type": "Process",
+    "description": "Фінішна обробка поверхні вала",
+    "source": "route-001",
+    "updated_at": "2026-11-22"
+  },
+  {
+    "id": "PRD-001",
+    "name": "Вал зі сталі 45",
+    "type": "Product",
+    "description": "Деталь типу вал, матеріал сталь 45",
+    "source": "drawing-001",
+    "updated_at": "2026-11-22"
+  }
+]
